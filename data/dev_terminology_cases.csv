@@ -1,0 +1,155 @@
+source,reference,hypothesis,human_category,near_miss
+CHI,waste,wist,ordinary_lexical_error,0
+CHI,still,steel,ordinary_lexical_error,0
+CHI,note,not,ordinary_lexical_error,0
+CHI,tech,tag,terminology_nearmiss,1
+CHI,sirkin,serkin,terminology_nearmiss,1
+CHI,benayan,benayen,terminology_nearmiss,1
+CHI,bounding,bonding,terminology_nearmiss,1
+CHI,rico,ricoh,terminology_nearmiss,1
+CHI,bounding,bonding,terminology_nearmiss,1
+CHI,vins,vinz,terminology_nearmiss,1
+CHI,vins,vinz,terminology_nearmiss,1
+CHI,vins,vinz,terminology_nearmiss,1
+CHI,rico,ricoh,terminology_nearmiss,1
+CHI,vins,vinz,terminology_nearmiss,1
+CHI,bushel,buschl,terminology_nearmiss,1
+CHI,tominski,tominsky,terminology_nearmiss,1
+CHI,owners,owner's,morphological_variant,0
+CHI,fusing for,using four,ordinary_lexical_error,0
+CHI,context,contents,ordinary_lexical_error,0
+CHI,word,work,ordinary_lexical_error,0
+CHI,related features,rate feature,ordinary_lexical_error,0
+CHI,related features,rate feature,ordinary_lexical_error,0
+CHI,substation,substitution,ordinary_lexical_error,0
+CHI,use the,then uses,alignment_artifact,0
+CHI,the inductance footprint,inductance full print,terminology_nearmiss,1
+CHI,gestures at,gesture and,ordinary_lexical_error,0
+CHI,complies for,comprised four,ordinary_lexical_error,0
+CHI,contact,content,ordinary_lexical_error,0
+CHI,ui similarity,ui's similarities,ordinary_lexical_error,0
+CHI,handy,handed,ordinary_lexical_error,0
+CHI,button,bottom,ordinary_lexical_error,0
+CHI,afc,nfc,terminology_nearmiss,1
+CHI,showed,shows,morphological_variant,0
+CHI,marvis,mawis,terminology_nearmiss,1
+CHI,marvis,mawis,terminology_nearmiss,1
+CHI,tashan show only,tayshyn sch ne,terminology_nearmiss,1
+CHI,scatter,scatterplot,terminology_nearmiss,1
+CHI,detected,detailed,ordinary_lexical_error,0
+CHI,achieved a,a triple,alignment_artifact,0
+CHI,raymond daxel,raimund dachselt,terminology_nearmiss,1
+CHI,testable or intative,testdevo an intuitive,alignment_artifact,0
+CHI,sensor's rate dropped,sensors will drop,ordinary_lexical_error,0
+CHI,pants,pens,ordinary_lexical_error,0
+CHI,sotkovsky,sartkowski,terminology_nearmiss,1
+CHI,tested,testing,morphological_variant,0
+CHI,footprint,print,terminology_nearmiss,1
+CHI,footprint,print,terminology_nearmiss,1
+CHI,go wants,goal was,ordinary_lexical_error,0
+CHI,multifactor,factor,terminology_nearmiss,1
+CHI,interaction,action,terminology_nearmiss,1
+CHI,phone card,phones hockey,ordinary_lexical_error,0
+CHI,tagging objects,technical object,terminology_nearmiss,1
+CHI,many,manual,ordinary_lexical_error,0
+CHI,intative,static,ordinary_lexical_error,0
+CHI,internet,entire,ordinary_lexical_error,0
+CHI,prompt,probe,ordinary_lexical_error,0
+CHI,was coined,with coins,ordinary_lexical_error,0
+CHI,10 times,same time,ordinary_lexical_error,0
+CHI,sign,size,ordinary_lexical_error,0
+CHI,mfc tech,mvc tags,terminology_nearmiss,1
+CHI,tooltips,tips,terminology_nearmiss,1
+CHI,glyphs,glues,terminology_nearmiss,1
+CHI,jason marvis,dresden mawis,alignment_artifact,0
+CHI,in broad coil that,board coils laid out,terminology_nearmiss,1
+CHI,textilesensor,sensor,terminology_nearmiss,1
+CHI,tether electrodes sandwiching,and true sandwich,terminology_nearmiss,1
+CHI,i am,i'm dan,alignment_artifact,0
+CHI,heatmap,map,terminology_nearmiss,1
+CHI,1st,first,morphological_variant,0
+CHI,normal technical,non metallic,alignment_artifact,0
+CHI,1st,first,morphological_variant,0
+CHI,1st,first,morphological_variant,0
+CHI,1st,first,morphological_variant,0
+CHI,1st,first,morphological_variant,0
+CHI,1st,first,morphological_variant,0
+CHI,3rd,third,morphological_variant,0
+CHI,aside from,for example,ordinary_lexical_error,0
+CHI,denmark's college,the moscology,alignment_artifact,0
+CHI,related,creative,ordinary_lexical_error,0
+CHI,pressure,previous,ordinary_lexical_error,0
+CHI,intelligent,entire,ordinary_lexical_error,0
+CHI,test car,tascale tascale,alignment_artifact,0
+CHI,phone airpods,air parts,terminology_nearmiss,1
+CHI,the smart,a smartwatch,alignment_artifact,0
+CHI,detect taking,take the,alignment_artifact,0
+CHI,2nd,second,morphological_variant,0
+CHI,so,soyeon,alignment_artifact,0
+CHI,2nd,second,morphological_variant,0
+CHI,2nd,second,morphological_variant,0
+CHI,tesco enabling,envoy in,alignment_artifact,0
+CHI,two,tooling,ordinary_lexical_error,0
+CHI,pocket,parking,ordinary_lexical_error,0
+CHI,schultz,charles,ordinary_lexical_error,0
+CHI,tag,text,terminology_nearmiss,1
+CHI,tech,tank,ordinary_lexical_error,0
+CHI,tether,tascale's,terminology_nearmiss,1
+CHI,read,reinforce,ordinary_lexical_error,0
+CHI,phone,four,ordinary_lexical_error,0
+CHI,tether,data,terminology_nearmiss,1
+CHI,things,scene,ordinary_lexical_error,0
+CHI,capacity,plastic,ordinary_lexical_error,0
+CHI,four eight,4 800,ordinary_lexical_error,0
+CHI,carry things,of see,alignment_artifact,0
+CHI,ten,10,morphological_variant,0
+CHI,ten,10,morphological_variant,0
+CHI,gesture,object,terminology_nearmiss,1
+CHI,1,one,morphological_variant,0
+CHI,3x2,two,terminology_nearmiss,1
+CHI,2,two,morphological_variant,0
+CHI,twelve,12,morphological_variant,0
+CHI,participants,participants',morphological_variant,0
+CHI,superimpose,superimposed,morphological_variant,0
+CHI,evaluated,evaluate,morphological_variant,0
+CHI,decreased,decrease,morphological_variant,0
+CHI,material,materials,morphological_variant,0
+CHI,observed,observe,morphological_variant,0
+CHI,observed,observe,morphological_variant,0
+CHI,gestures,gesture,morphological_variant,0
+CHI,drivers,drivers',morphological_variant,0
+CHI,objects,object,morphological_variant,0
+CHI,details,detail,morphological_variant,0
+CHI,objects,object,morphological_variant,0
+CHI,columns,column,morphological_variant,0
+CHI,levels,level,morphological_variant,0
+CHI,place,places,morphological_variant,0
+CHI,types,type,morphological_variant,0
+CHI,type,types,morphological_variant,0
+CHI,work,works,morphological_variant,0
+CHI,size,sized,morphological_variant,0
+CHI,size,sized,morphological_variant,0
+CHI,collect,collected,morphological_variant,0
+CHI,conducted,conduct,morphological_variant,0
+CHI,key,keys,morphological_variant,0
+CHI,there,there's,morphological_variant,0
+CHI,user's,user,morphological_variant,0
+CHI,asked,ask,morphological_variant,0
+CHI,box,boxed,morphological_variant,0
+CHI,their,the,alignment_artifact,0
+CHI,a,an,alignment_artifact,0
+CHI,in,and,alignment_artifact,0
+CHI,and,in,alignment_artifact,0
+CHI,the,tascale,alignment_artifact,0
+CHI,and since,this is,alignment_artifact,0
+CHI,i,i'll,alignment_artifact,0
+CHI,the,objects,alignment_artifact,0
+CHI,the,objects,alignment_artifact,0
+CHI,them,it,alignment_artifact,0
+CHI,when,or,alignment_artifact,0
+CHI,the,a,alignment_artifact,0
+CHI,the,a,alignment_artifact,0
+CHI,a,the,alignment_artifact,0
+CHI,a,the,alignment_artifact,0
+CHI,a,the,alignment_artifact,0
+CHI,finger,as,alignment_artifact,0

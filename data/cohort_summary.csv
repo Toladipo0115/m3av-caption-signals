@@ -1,0 +1,11 @@
+split,source,recordings,mean_duration_min
+DEV,CHI,51,4.87
+DEV,IPP,5,43.89
+DEV,MLS,6,26.76
+DEV,NIH,18,61.05
+DEV,Ubi,10,5.82
+TEST,CHI,50,4.9
+TEST,IPP,10,16.2
+TEST,MLS,4,40.0
+TEST,NIH,16,64.9
+TEST,Ubi,15,5.7

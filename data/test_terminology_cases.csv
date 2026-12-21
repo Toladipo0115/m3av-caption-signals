@@ -1,0 +1,601 @@
+source,reference,hypothesis,human_category,near_miss
+MLS,a1 a1,e one,alignment_artifact,0
+CHI,tradeoffs,offs,alignment_artifact,0
+Ubi,master comes,must come,morphological_variant,0
+CHI,recognizes,recognises,morphological_variant,0
+CHI,contain,contained,morphological_variant,0
+MLS,times e1 plus,dot dot dot,alignment_artifact,0
+IPP,nonstandard,standard,alignment_artifact,0
+CHI,home,homeschool,alignment_artifact,0
+IPP,parody,parity,ordinary_lexical_error,0
+CHI,combines,components,morphological_variant,0
+CHI,tablet,tabulator,alignment_artifact,0
+IPP,us,s,ordinary_lexical_error,0
+Ubi,confirms,confers,alignment_artifact,0
+Ubi,employ,employs,alignment_artifact,0
+CHI,besko,skow,alignment_artifact,0
+NIH,ping lo,pinglo in,terminology_nearmiss,1
+NIH,ctla,cto4,terminology_nearmiss,1
+Ubi,height,higher,alignment_artifact,0
+MLS,w,wt,ordinary_lexical_error,0
+MLS,0,naught,alignment_artifact,0
+IPP,ten,10,morphological_variant,0
+MLS,a,at,ordinary_lexical_error,0
+MLS,and,would,ordinary_lexical_error,0
+NIH,associated,assisted,alignment_artifact,0
+Ubi,to,mechanism,alignment_artifact,0
+MLS,en,n,ordinary_lexical_error,0
+MLS,one,1,morphological_variant,0
+IPP,three,iii,morphological_variant,0
+MLS,nought,naught,ordinary_lexical_error,0
+IPP,strom,stroma,ordinary_lexical_error,0
+CHI,ar,air,ordinary_lexical_error,0
+CHI,tables,table,ordinary_lexical_error,0
+CHI,resulted,rejected,alignment_artifact,0
+IPP,in,enforce,alignment_artifact,0
+NIH,increased,increases,ordinary_lexical_error,0
+CHI,gucci,guqing,terminology_nearmiss,1
+MLS,5th,fifth,morphological_variant,0
+NIH,golnaz,gomez,terminology_nearmiss,1
+CHI,keyboards,keyboard,ordinary_lexical_error,0
+Ubi,e g,for example,morphological_variant,0
+Ubi,csi,second,ordinary_lexical_error,0
+MLS,i,it,ordinary_lexical_error,0
+NIH,hypertelorism,hypertellerism,morphological_variant,0
+IPP,2,two,terminology_nearmiss,1
+IPP,you,you've,ordinary_lexical_error,0
+IPP,rules,rule,ordinary_lexical_error,0
+MLS,one,1,morphological_variant,0
+IPP,e g,for example,morphological_variant,0
+IPP,e g,for example,morphological_variant,0
+Ubi,we're,were,ordinary_lexical_error,0
+MLS,three,3,morphological_variant,0
+NIH,violetta,violeta,terminology_nearmiss,1
+Ubi,the,a,ordinary_lexical_error,0
+NIH,pd,pd1,terminology_nearmiss,1
+CHI,we,we're,ordinary_lexical_error,0
+CHI,get,gets,ordinary_lexical_error,0
+NIH,cas,cas9,terminology_nearmiss,1
+MLS,one,1,morphological_variant,0
+IPP,too,two,alignment_artifact,0
+IPP,in the,and dystroma,alignment_artifact,0
+CHI,guqin,guqing,ordinary_lexical_error,0
+CHI,a3d,3d,ordinary_lexical_error,0
+CHI,place,plays,alignment_artifact,0
+IPP,doesn't,don't,ordinary_lexical_error,0
+CHI,explanations,explanation,ordinary_lexical_error,0
+Ubi,detection,deduction,alignment_artifact,0
+Ubi,metier,matir,terminology_nearmiss,1
+IPP,for,to,alignment_artifact,0
+CHI,noon new,nun liu,alignment_artifact,0
+IPP,menikoff,menekoff,terminology_nearmiss,1
+Ubi,use,using,ordinary_lexical_error,0
+NIH,lamin,laminates,terminology_nearmiss,1
+MLS,for,with,alignment_artifact,0
+NIH,should,still,alignment_artifact,0
+Ubi,jru,gru,terminology_nearmiss,1
+IPP,costs,cost,ordinary_lexical_error,0
+Ubi,observe,observed,ordinary_lexical_error,0
+NIH,on,about,alignment_artifact,0
+CHI,and amia to all,an ambient tool summarizes,terminology_nearmiss,1
+Ubi,our,rl,alignment_artifact,0
+Ubi,may,maybe,ordinary_lexical_error,0
+Ubi,hardware host,well hosted,ordinary_lexical_error,0
+IPP,1st,first,morphological_variant,0
+NIH,one of,what are,alignment_artifact,0
+Ubi,the,a,alignment_artifact,0
+CHI,result shows,results show,ordinary_lexical_error,0
+CHI,1st dppedia is,first dpp does,terminology_nearmiss,1
+NIH,on,ipilimumab,terminology_nearmiss,1
+IPP,trug,trugh,terminology_nearmiss,1
+IPP,when,where,alignment_artifact,0
+Ubi,they,the,ordinary_lexical_error,0
+CHI,conduct,conducted,ordinary_lexical_error,0
+MLS,w,w1,terminology_nearmiss,1
+NIH,2nd,second,morphological_variant,0
+Ubi,you,we,alignment_artifact,0
+Ubi,environmental,environment,ordinary_lexical_error,0
+Ubi,jru,gruclf,terminology_nearmiss,1
+Ubi,an,in,alignment_artifact,0
+NIH,thinkfingers,fingers,ordinary_lexical_error,0
+MLS,followed,as,alignment_artifact,0
+IPP,brainpower,power,ordinary_lexical_error,0
+Ubi,bare,backward,alignment_artifact,0
+Ubi,5,five,morphological_variant,0
+IPP,there's,are,alignment_artifact,0
+NIH,proteus,protease,terminology_nearmiss,1
+MLS,though,if,alignment_artifact,0
+NIH,clek,klek2d,terminology_nearmiss,1
+CHI,china,guqing,alignment_artifact,0
+IPP,the,percent,alignment_artifact,0
+NIH,lamon,lamin,terminology_nearmiss,1
+Ubi,sets,sites,ordinary_lexical_error,0
+CHI,1st,first,morphological_variant,0
+CHI,interleave,live,alignment_artifact,0
+CHI,keech,kiech,ordinary_lexical_error,0
+IPP,could,can,ordinary_lexical_error,0
+MLS,isomorphism,homomorphism,terminology_nearmiss,1
+MLS,1st,first,morphological_variant,0
+NIH,azim surani,azeem serani,terminology_nearmiss,1
+IPP,00,o'clock,alignment_artifact,0
+Ubi,that,them,alignment_artifact,0
+Ubi,essay,sa,ordinary_lexical_error,0
+IPP,three,iii,morphological_variant,0
+Ubi,1st,first,morphological_variant,0
+CHI,explore,explored,ordinary_lexical_error,0
+NIH,encore,ncore,terminology_nearmiss,1
+Ubi,imitate,emitted,terminology_nearmiss,1
+IPP,reached,reach,ordinary_lexical_error,0
+IPP,trub,truby,terminology_nearmiss,1
+Ubi,while,by,alignment_artifact,0
+NIH,pro,probands,terminology_nearmiss,1
+NIH,tbi,tbis,terminology_nearmiss,1
+NIH,basic,based,ordinary_lexical_error,0
+CHI,calculates,preplates,terminology_nearmiss,1
+MLS,than,then,ordinary_lexical_error,0
+Ubi,posture,poster,ordinary_lexical_error,0
+NIH,and,in,alignment_artifact,0
+MLS,n,end,ordinary_lexical_error,0
+Ubi,raw,low,alignment_artifact,0
+IPP,paclitaxel coded,taxel coated,terminology_nearmiss,1
+Ubi,play data,played it,ordinary_lexical_error,0
+IPP,on,in,ordinary_lexical_error,0
+NIH,ten,10,morphological_variant,0
+Ubi,propose,proposed,morphological_variant,0
+Ubi,ibeam,beam,terminology_nearmiss,1
+MLS,ok,okay,morphological_variant,0
+CHI,for,forest,ordinary_lexical_error,0
+MLS,that,that's,ordinary_lexical_error,0
+MLS,equatio,equazio,terminology_nearmiss,1
+IPP,i,they,alignment_artifact,0
+IPP,three,iii,morphological_variant,0
+CHI,ar,air,ordinary_lexical_error,0
+MLS,you,uh,alignment_artifact,0
+NIH,ncor,ncore,terminology_nearmiss,1
+IPP,n,nih,terminology_nearmiss,1
+Ubi,a,the,alignment_artifact,0
+MLS,converge,convert,ordinary_lexical_error,0
+IPP,seven,7,morphological_variant,0
+CHI,data,dataset,morphological_variant,0
+MLS,x,xn,alignment_artifact,0
+CHI,pair,parasocial,terminology_nearmiss,1
+IPP,i,icos,terminology_nearmiss,1
+CHI,resistance,resistant,ordinary_lexical_error,0
+Ubi,means,meets,ordinary_lexical_error,0
+Ubi,neuro,neurofair,terminology_nearmiss,1
+IPP,the,a,alignment_artifact,0
+CHI,multi,multimodal,terminology_nearmiss,1
+MLS,x,xn,alignment_artifact,0
+CHI,guqin,guqing,ordinary_lexical_error,0
+Ubi,train,trained,ordinary_lexical_error,0
+IPP,to,of,alignment_artifact,0
+Ubi,express it,presence expressed,ordinary_lexical_error,0
+IPP,honor,of,alignment_artifact,0
+NIH,nihers,ers,terminology_nearmiss,1
+MLS,e g,for example,morphological_variant,0
+Ubi,less,last,alignment_artifact,0
+Ubi,user,users',ordinary_lexical_error,0
+MLS,we,you,alignment_artifact,0
+Ubi,this,dc,alignment_artifact,0
+NIH,trem,trm2,ordinary_lexical_error,0
+MLS,one,1,morphological_variant,0
+CHI,artifact,artefact,ordinary_lexical_error,0
+IPP,its,it's,ordinary_lexical_error,0
+MLS,multistep,step,ordinary_lexical_error,0
+IPP,3rd,third,morphological_variant,0
+Ubi,a,another,alignment_artifact,0
+Ubi,second,standard,alignment_artifact,0
+IPP,had,how,alignment_artifact,0
+NIH,sheddinger,shettinger,terminology_nearmiss,1
+IPP,undue,undo,ordinary_lexical_error,0
+Ubi,based,base,ordinary_lexical_error,0
+NIH,four,4,morphological_variant,0
+Ubi,users,users',ordinary_lexical_error,0
+Ubi,dhh home,dhs homosystem,terminology_nearmiss,1
+CHI,recognizes,recognises,ordinary_lexical_error,0
+MLS,z,zn,alignment_artifact,0
+NIH,required,acquired,ordinary_lexical_error,0
+MLS,non,nonlinear,terminology_nearmiss,1
+MLS,theater,theatre,ordinary_lexical_error,0
+MLS,a,the,alignment_artifact,0
+NIH,1st,first,morphological_variant,0
+NIH,epithelial,epithelium,terminology_nearmiss,1
+CHI,her,our,alignment_artifact,0
+NIH,2,two,morphological_variant,0
+IPP,n,nih,alignment_artifact,0
+MLS,2nd,second,morphological_variant,0
+Ubi,thus,because,alignment_artifact,0
+CHI,protrusion face,position facetime,terminology_nearmiss,1
+CHI,site,sight,ordinary_lexical_error,0
+CHI,achieved,achieves,alignment_artifact,0
+CHI,tla,elect,alignment_artifact,0
+MLS,2nd,second,morphological_variant,0
+IPP,three,iii,morphological_variant,0
+IPP,forth,fourth,morphological_variant,0
+CHI,correct,crack,alignment_artifact,0
+MLS,x,xn,alignment_artifact,0
+MLS,c,c1,alignment_artifact,0
+NIH,cd,cd107,alignment_artifact,0
+IPP,discussed,discuss,ordinary_lexical_error,0
+MLS,one,1,morphological_variant,0
+Ubi,pattern,in,alignment_artifact,0
+MLS,a,accountable,alignment_artifact,0
+CHI,read,like,alignment_artifact,0
+CHI,shared,short,alignment_artifact,0
+NIH,strengthening lamin,strengthens laminates,terminology_nearmiss,1
+IPP,council,counsel,ordinary_lexical_error,0
+Ubi,recognizers,recognizer's,ordinary_lexical_error,0
+CHI,e g,for example,morphological_variant,0
+NIH,during,their,alignment_artifact,0
+Ubi,participants,participants',ordinary_lexical_error,0
+NIH,6000,000,ordinary_lexical_error,0
+IPP,jeannine,jadine,ordinary_lexical_error,0
+CHI,copter,copta,terminology_nearmiss,1
+IPP,inappropriately,appropriately,ordinary_lexical_error,0
+CHI,kaixin,xin,terminology_nearmiss,1
+CHI,indicated,indicate,ordinary_lexical_error,0
+MLS,ok,okay,morphological_variant,0
+CHI,diameter,geometry,ordinary_lexical_error,0
+Ubi,ports,pulse,ordinary_lexical_error,0
+Ubi,strengths,strength,ordinary_lexical_error,0
+NIH,ok,okay,morphological_variant,0
+MLS,thats,that's,ordinary_lexical_error,0
+MLS,solution,solutions,ordinary_lexical_error,0
+MLS,a,second,alignment_artifact,0
+MLS,characterization,characterisation,ordinary_lexical_error,0
+Ubi,coarse grained,cause quarantined,terminology_nearmiss,1
+IPP,you,you'll,ordinary_lexical_error,0
+Ubi,they,they'll,ordinary_lexical_error,0
+IPP,sulfa,also,ordinary_lexical_error,0
+CHI,bongshin,bongjini,terminology_nearmiss,1
+MLS,if,uh,terminology_nearmiss,1
+MLS,the,this,alignment_artifact,0
+Ubi,place,placed,ordinary_lexical_error,0
+NIH,karla's,carla's,ordinary_lexical_error,0
+Ubi,30,certain,alignment_artifact,0
+NIH,keiji,casey,alignment_artifact,0
+MLS,zero,0,morphological_variant,0
+NIH,20000,000,terminology_nearmiss,1
+CHI,summarized,summarised,ordinary_lexical_error,0
+IPP,review,view,ordinary_lexical_error,0
+Ubi,jru,gru,ordinary_lexical_error,0
+Ubi,synchronized,synchronous,ordinary_lexical_error,0
+IPP,three,iii,morphological_variant,0
+NIH,the,hrs,alignment_artifact,0
+NIH,so you have,both t bet,alignment_artifact,0
+NIH,centrosome,zone,alignment_artifact,0
+NIH,age,aged,ordinary_lexical_error,0
+CHI,timeurl,tinyurl,alignment_artifact,0
+IPP,they,there,alignment_artifact,0
+MLS,1st,first,morphological_variant,0
+MLS,one,1,morphological_variant,0
+NIH,lag,lag3,ordinary_lexical_error,0
+IPP,trug,trugh,ordinary_lexical_error,0
+Ubi,or,are,alignment_artifact,0
+NIH,drug bound,capsid capsid,alignment_artifact,0
+Ubi,agnostic,stick,alignment_artifact,0
+MLS,ok,okay,morphological_variant,0
+IPP,were,are,alignment_artifact,0
+NIH,cas,cas9,ordinary_lexical_error,0
+CHI,resistant force,resistance for,ordinary_lexical_error,0
+Ubi,where,regaining,alignment_artifact,0
+CHI,and,as,alignment_artifact,0
+MLS,nought,naught,ordinary_lexical_error,0
+MLS,being,be,ordinary_lexical_error,0
+IPP,mark,marked,ordinary_lexical_error,0
+CHI,this,the,ordinary_lexical_error,0
+NIH,when vision,we envisioned,ordinary_lexical_error,0
+Ubi,min,minute,ordinary_lexical_error,0
+NIH,ribozyme,ribosome,ordinary_lexical_error,0
+Ubi,foot,food,ordinary_lexical_error,0
+Ubi,deep,deconvolutional,terminology_nearmiss,1
+CHI,grabber,gravel,terminology_nearmiss,1
+CHI,ppc's,ppcs,terminology_nearmiss,1
+MLS,w,wt,ordinary_lexical_error,0
+IPP,to jam,in jama,ordinary_lexical_error,0
+MLS,1st,first,morphological_variant,0
+NIH,partner's,is,ordinary_lexical_error,0
+MLS,w,wxx,ordinary_lexical_error,0
+Ubi,hundred thousand,100 000,morphological_variant,0
+CHI,common fate cast,chromefate caste's autocompletion,terminology_nearmiss,1
+IPP,a,115,alignment_artifact,0
+NIH,well,oh,alignment_artifact,0
+NIH,cut,cutoffs,ordinary_lexical_error,0
+MLS,ok,okay,morphological_variant,0
+NIH,looked,look,ordinary_lexical_error,0
+NIH,lamins,laminates,ordinary_lexical_error,0
+NIH,cord,choroid,ordinary_lexical_error,0
+NIH,differentiative,differential,ordinary_lexical_error,0
+CHI,this problem has,these problems have,ordinary_lexical_error,0
+NIH,iliac,ileic,terminology_nearmiss,1
+IPP,three,iii,morphological_variant,0
+Ubi,daqing,zhaqing,terminology_nearmiss,1
+NIH,walchok,walchak,terminology_nearmiss,1
+MLS,ordering,ordinary,ordinary_lexical_error,0
+MLS,x,xn,alignment_artifact,0
+CHI,keych,kiech,terminology_nearmiss,1
+IPP,noursi,norsi,terminology_nearmiss,1
+CHI,share,show,terminology_nearmiss,1
+Ubi,fare,fair,ordinary_lexical_error,0
+IPP,us,s,ordinary_lexical_error,0
+IPP,and,the,alignment_artifact,0
+IPP,it's,that's,alignment_artifact,0
+NIH,seq,seek,alignment_artifact,0
+MLS,e,e2,ordinary_lexical_error,0
+IPP,this,a,alignment_artifact,0
+MLS,et,etc,ordinary_lexical_error,0
+MLS,finite,finitely,ordinary_lexical_error,0
+NIH,f,fc,ordinary_lexical_error,0
+NIH,cd,cd8s,terminology_nearmiss,1
+Ubi,foot,food,ordinary_lexical_error,0
+MLS,non,nonlinearity,terminology_nearmiss,1
+Ubi,speaker,speakersoner,ordinary_lexical_error,0
+IPP,than,and,ordinary_lexical_error,0
+NIH,1st,first,morphological_variant,0
+NIH,is,as,alignment_artifact,0
+NIH,th one like metacluster,th1 like meta cluster,ordinary_lexical_error,0
+Ubi,tours,tourists',ordinary_lexical_error,0
+NIH,u g,ugcg in,ordinary_lexical_error,0
+CHI,virguqin,guqing,terminology_nearmiss,1
+IPP,three,iii,morphological_variant,0
+IPP,n,nih,ordinary_lexical_error,0
+Ubi,propose,proposed,ordinary_lexical_error,0
+CHI,pflip,flip,ordinary_lexical_error,0
+Ubi,hebridian,dm,terminology_nearmiss,1
+IPP,others,researchers,alignment_artifact,0
+NIH,ctla,ctla4,terminology_nearmiss,1
+CHI,vision,an,alignment_artifact,0
+IPP,cradas,craters,terminology_nearmiss,1
+CHI,cards,cars,ordinary_lexical_error,0
+NIH,going,gonna,ordinary_lexical_error,0
+NIH,1st,first,morphological_variant,0
+NIH,dieffenbach,diefenbach,terminology_nearmiss,1
+IPP,ok,okay,morphological_variant,0
+CHI,commonly used,common use,ordinary_lexical_error,0
+IPP,there,there's,ordinary_lexical_error,0
+CHI,guqin,guqing,terminology_nearmiss,1
+NIH,il,aisle,terminology_nearmiss,1
+CHI,qiwen,chibun,terminology_nearmiss,1
+CHI,keych,kiech,terminology_nearmiss,1
+IPP,n,nih,ordinary_lexical_error,0
+IPP,and,in,ordinary_lexical_error,0
+MLS,a,at,alignment_artifact,0
+NIH,yongzhou,yongjou,terminology_nearmiss,1
+MLS,ok,okay,morphological_variant,0
+NIH,02,to,alignment_artifact,0
+IPP,there,there's,alignment_artifact,0
+CHI,form factor really,phone filter rarely,terminology_nearmiss,1
+Ubi,human,humans,ordinary_lexical_error,0
+NIH,tao,talu,ordinary_lexical_error,0
+IPP,1st,first,morphological_variant,0
+NIH,disabilities,disability,ordinary_lexical_error,0
+CHI,an,air,ordinary_lexical_error,0
+MLS,x0,zero,alignment_artifact,0
+IPP,risks,risk,ordinary_lexical_error,0
+Ubi,participants,participants',ordinary_lexical_error,0
+CHI,1st facet,first visit,ordinary_lexical_error,0
+MLS,i,ij,ordinary_lexical_error,0
+NIH,they're grouped,their group,ordinary_lexical_error,0
+CHI,and,that,alignment_artifact,0
+IPP,human,non,ordinary_lexical_error,0
+NIH,breaks,brakes,ordinary_lexical_error,0
+NIH,neural,neurostem,terminology_nearmiss,1
+NIH,a thousand,1 000,morphological_variant,0
+MLS,you,we,alignment_artifact,0
+CHI,six,6,morphological_variant,0
+NIH,octomer,october,morphological_variant,0
+Ubi,auto encoder,autoencoder learns,terminology_nearmiss,1
+CHI,formalize,formalized,morphological_variant,0
+NIH,hypothesis,hypotheses,terminology_nearmiss,1
+Ubi,1st,first,morphological_variant,0
+Ubi,or,of,alignment_artifact,0
+Ubi,speakersonar,speakersoner,terminology_nearmiss,1
+CHI,team's,tim's,ordinary_lexical_error,0
+MLS,e,e1,ordinary_lexical_error,0
+Ubi,deaf,different,alignment_artifact,0
+IPP,an,and,alignment_artifact,0
+NIH,factor,factors,morphological_variant,0
+CHI,phrase,freeze,ordinary_lexical_error,0
+CHI,roc,rock,ordinary_lexical_error,0
+CHI,the,a,ordinary_lexical_error,0
+CHI,tactile,tachao,alignment_artifact,0
+Ubi,9,nine,morphological_variant,0
+Ubi,fares,fairs,ordinary_lexical_error,0
+Ubi,svpr,sppr,terminology_nearmiss,1
+IPP,anytime,time,ordinary_lexical_error,0
+IPP,us,s,ordinary_lexical_error,0
+CHI,indepth,depth,ordinary_lexical_error,0
+Ubi,fare,fair,ordinary_lexical_error,0
+MLS,paths,parts,ordinary_lexical_error,0
+MLS,s,s1,terminology_nearmiss,1
+IPP,e g,for example,morphological_variant,0
+CHI,fingers,finger,morphological_variant,0
+NIH,study,certain,alignment_artifact,0
+CHI,p,p3,ordinary_lexical_error,0
+MLS,an equality,in quality,ordinary_lexical_error,0
+NIH,myelogenic,mitogenic,terminology_nearmiss,1
+CHI,young,yong,terminology_nearmiss,1
+NIH,hdac three,are hdac3,terminology_nearmiss,1
+MLS,a,the,alignment_artifact,0
+NIH,pd,pd1,ordinary_lexical_error,0
+IPP,dr,doctor,morphological_variant,0
+CHI,its,it's,morphological_variant,0
+MLS,pre,freedoms,alignment_artifact,0
+IPP,cradas,kratos,terminology_nearmiss,1
+NIH,10000,000,alignment_artifact,0
+NIH,fall,falling,ordinary_lexical_error,0
+MLS,non,nonlinear,ordinary_lexical_error,0
+NIH,clonal,total,alignment_artifact,0
+MLS,zero one zero zero one,0 1 0 0 1,morphological_variant,0
+IPP,translation,translational,ordinary_lexical_error,0
+CHI,teresa almeida,trizal mehta,terminology_nearmiss,1
+CHI,argue,argued,ordinary_lexical_error,0
+IPP,declined,decline,ordinary_lexical_error,0
+CHI,talked,talk,ordinary_lexical_error,0
+CHI,this,they,alignment_artifact,0
+CHI,rq,rq2,alignment_artifact,0
+IPP,1st,first,morphological_variant,0
+MLS,y,yn,alignment_artifact,0
+Ubi,tradeoff,off,ordinary_lexical_error,0
+Ubi,1st,first,morphological_variant,0
+CHI,auto,autocompletions,ordinary_lexical_error,0
+NIH,culminate,culminates,ordinary_lexical_error,0
+Ubi,fingertrace,trans,terminology_nearmiss,1
+MLS,nought,naught,ordinary_lexical_error,0
+IPP,n,nih,terminology_nearmiss,1
+MLS,end,endpoints,ordinary_lexical_error,0
+NIH,these are,is our,alignment_artifact,0
+Ubi,encourages,incurs,alignment_artifact,0
+MLS,two,2,morphological_variant,0
+MLS,well,what,alignment_artifact,0
+CHI,costs,cost,ordinary_lexical_error,0
+NIH,poly,polyallergenine,terminology_nearmiss,1
+NIH,knockdowns,downs,ordinary_lexical_error,0
+NIH,all the,it with,alignment_artifact,0
+CHI,scholarfis,scholarfi's,terminology_nearmiss,1
+IPP,us,s,ordinary_lexical_error,0
+MLS,ok,okay,morphological_variant,0
+CHI,shumin zhai,ying jai,terminology_nearmiss,1
+NIH,it,it'll,ordinary_lexical_error,0
+Ubi,weighted sum,waged summer,ordinary_lexical_error,0
+Ubi,lost,loss,ordinary_lexical_error,0
+IPP,observed,absolve,ordinary_lexical_error,0
+MLS,but,we,alignment_artifact,0
+Ubi,deep,deconvolutional,ordinary_lexical_error,0
+IPP,there,there's,morphological_variant,0
+Ubi,takeaway,away,ordinary_lexical_error,0
+NIH,neural,neurostem,terminology_nearmiss,1
+MLS,factorisation,factorization,morphological_variant,0
+IPP,n,nih,ordinary_lexical_error,0
+IPP,fine,vine,ordinary_lexical_error,0
+NIH,forms immobile aggregates,form immobiles aggregate,terminology_nearmiss,1
+MLS,x,xn,ordinary_lexical_error,0
+NIH,encoded oligomers,encoder ligaments,terminology_nearmiss,1
+MLS,m,mj,ordinary_lexical_error,0
+MLS,ok,okay,morphological_variant,0
+MLS,zero,0,morphological_variant,0
+Ubi,fare,fair,ordinary_lexical_error,0
+MLS,situation,situations,ordinary_lexical_error,0
+CHI,locimemory,memory,terminology_nearmiss,1
+MLS,a,the,alignment_artifact,0
+Ubi,present,presence,ordinary_lexical_error,0
+IPP,mcdonald,mcdonald's,ordinary_lexical_error,0
+CHI,ms,animates,terminology_nearmiss,1
+NIH,icam,icom,terminology_nearmiss,1
+NIH,mutations,mutation,terminology_nearmiss,1
+Ubi,csi,state's,ordinary_lexical_error,0
+Ubi,1st,first,morphological_variant,0
+NIH,thing,way,alignment_artifact,0
+MLS,2nd,second,morphological_variant,0
+CHI,space,spaced,ordinary_lexical_error,0
+CHI,it is asks in,its x and y,alignment_artifact,0
+NIH,hippocampus,compass,terminology_nearmiss,1
+CHI,in,and,alignment_artifact,0
+NIH,may,maybe,alignment_artifact,0
+IPP,subjects,subject's,ordinary_lexical_error,0
+IPP,of,a,alignment_artifact,0
+Ubi,control of,controller preparation,terminology_nearmiss,1
+NIH,all,old,alignment_artifact,0
+IPP,this,business,alignment_artifact,0
+MLS,c,c2,ordinary_lexical_error,0
+Ubi,fares,fairs,ordinary_lexical_error,0
+Ubi,ace,asl,ordinary_lexical_error,0
+MLS,fn,n,ordinary_lexical_error,0
+Ubi,fire incidents,fair incidence,ordinary_lexical_error,0
+Ubi,there lacks,their lengths,ordinary_lexical_error,0
+NIH,by,my,alignment_artifact,0
+Ubi,1st,first,morphological_variant,0
+MLS,nought,naught,ordinary_lexical_error,0
+IPP,in,and,alignment_artifact,0
+CHI,3,iii,morphological_variant,0
+MLS,x,xx,ordinary_lexical_error,0
+IPP,the,right,alignment_artifact,0
+NIH,dirk,dirk1a,terminology_nearmiss,1
+MLS,poincar,poincare,ordinary_lexical_error,0
+CHI,are balanced,our balance,ordinary_lexical_error,0
+NIH,knockdown,down,ordinary_lexical_error,0
+IPP,100,hundred,morphological_variant,0
+CHI,it's,it,ordinary_lexical_error,0
+CHI,as,and,alignment_artifact,0
+MLS,ok,okay,morphological_variant,0
+CHI,architecture,architectural,ordinary_lexical_error,0
+NIH,ourself,ourselves,morphological_variant,0
+IPP,comprised,comprise,ordinary_lexical_error,0
+NIH,fgf,fgfs,terminology_nearmiss,1
+CHI,e g,for example,morphological_variant,0
+CHI,3,three,morphological_variant,0
+Ubi,smart,smartphone,ordinary_lexical_error,0
+IPP,three,iii,morphological_variant,0
+IPP,involve,involved,ordinary_lexical_error,0
+IPP,i,irbs,ordinary_lexical_error,0
+IPP,3000,000,ordinary_lexical_error,0
+NIH,lads,lats,ordinary_lexical_error,0
+NIH,cope,coat,ordinary_lexical_error,0
+Ubi,participants,participants',ordinary_lexical_error,0
+IPP,the the son,brother in law,alignment_artifact,0
+MLS,modelling,modeling,terminology_nearmiss,1
+MLS,why,y,alignment_artifact,0
+MLS,it's,is,alignment_artifact,0
+CHI,attention,attentional,ordinary_lexical_error,0
+MLS,nought,naught,ordinary_lexical_error,0
+Ubi,peking,tiff,alignment_artifact,0
+NIH,1998,eight,alignment_artifact,0
+MLS,x,xn,alignment_artifact,0
+NIH,the,this,alignment_artifact,0
+NIH,e g rox,for example rox1rna,alignment_artifact,0
+MLS,ok,okay,morphological_variant,0
+IPP,i,icos,ordinary_lexical_error,0
+MLS,a,the,alignment_artifact,0
+Ubi,multipath,part,ordinary_lexical_error,0
+IPP,in,and,alignment_artifact,0
+Ubi,common,commons,ordinary_lexical_error,0
+CHI,lap,lab,ordinary_lexical_error,0
+CHI,thomson et al characterized,plumps and nano characterize,terminology_nearmiss,1
+MLS,1st,first,morphological_variant,0
+Ubi,jru,gru,terminology_nearmiss,1
+CHI,correct,crack,alignment_artifact,0
+MLS,a,the,alignment_artifact,0
+MLS,limitedious of,um tedious,alignment_artifact,0
+Ubi,train,trained,ordinary_lexical_error,0
+Ubi,2,two,morphological_variant,0
+CHI,mesmanian,missmanian,terminology_nearmiss,1
+CHI,use,used,ordinary_lexical_error,0
+Ubi,min,minutes,ordinary_lexical_error,0
+NIH,jack,jak,ordinary_lexical_error,0
+CHI,training,trading,ordinary_lexical_error,0
+Ubi,signs,science,terminology_nearmiss,1
+MLS,that,the,alignment_artifact,0
+MLS,multistep,step,ordinary_lexical_error,0
+IPP,offer,for,ordinary_lexical_error,0
+Ubi,50,15,alignment_artifact,0
+MLS,1st,first,morphological_variant,0
+MLS,x,xn,ordinary_lexical_error,0
+IPP,that,a,alignment_artifact,0
+MLS,ok,okay,morphological_variant,0
+CHI,hci,hdi,ordinary_lexical_error,0
+IPP,4014,14,ordinary_lexical_error,0
+IPP,second category,and here's,alignment_artifact,0
+Ubi,policy,partial,alignment_artifact,0
+Ubi,uses,as,alignment_artifact,0
+MLS,y,yn,alignment_artifact,0
+Ubi,practically,proactively,alignment_artifact,0
+CHI,1,i,alignment_artifact,0
+IPP,terms,term,ordinary_lexical_error,0
+IPP,menafravac,menafrovac,ordinary_lexical_error,0
+Ubi,home,homosystem,ordinary_lexical_error,0
+MLS,kolmogorov,kornmogorov,ordinary_lexical_error,0
+MLS,w,wxx,ordinary_lexical_error,0
+CHI,fridge,freezeflow,ordinary_lexical_error,0
+IPP,there's a reasonable,they're reasonable in,ordinary_lexical_error,0
+CHI,targeted,target,ordinary_lexical_error,0
+NIH,6,six,morphological_variant,0
+CHI,task guarded,daskard and,terminology_nearmiss,1
+MLS,z,zn,ordinary_lexical_error,0
+IPP,may be,maybe were,ordinary_lexical_error,0
+Ubi,metier,matir,terminology_nearmiss,1
+NIH,n,nia,terminology_nearmiss,1
+NIH,of,e4,terminology_nearmiss,1
+MLS,w,wt,alignment_artifact,0
+IPP,a,edematous,alignment_artifact,0
+IPP,with,the,alignment_artifact,0
+IPP,protections or,protection ohrp,terminology_nearmiss,1

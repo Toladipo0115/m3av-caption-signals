@@ -1,0 +1,3 @@
+aggregation,recordings,precision,recall,f1,accuracy
+macro_recording_mean,95,0.957871,0.985338,0.971281,0.951080
+micro_frame_aggregate,95,0.947086,0.984549,0.965454,0.940049

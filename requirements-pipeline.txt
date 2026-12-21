@@ -1,0 +1,6 @@
+-r requirements.txt
+pandas>=1.5
+jiwer
+faster-whisper
+silero-vad==6.2.1
+torch
