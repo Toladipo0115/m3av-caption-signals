@@ -44,7 +44,7 @@ data/
   dev_vad_summary.csv                DEV energy-VAD and Silero means over 90 recordings
   cohort_summary.csv                 recordings and mean duration per split and source
   test_terminology_recording_groups.csv  pseudonymous recording group for each TEST case
-figures/                     Fig. 1 to Fig. 3 of the paper (SVG, with PNG where available)
+figures/                     Fig. 1 to Fig. 3 exactly as printed in the paper (PNG)
 pipeline/                    audio-to-results scripts (steps 01 to 06)
 reproduce/                   scripts that recheck every reported number
 src/m3av_signals/            frozen implementation (normalization, phonetic score, frame scoring, statistics)
