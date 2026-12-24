@@ -2,7 +2,7 @@
 
 Code and evaluation data for the paper:
 
-> T. Oladipo, A. Tankeh, and F. Oladipo, "M3AV: Multi-Source Evaluation of Temporal and Terminology Signals for Lecture-Caption Accessibility Triage," accepted for presentation at the 15th Int. Conf. Intelligent Control and Information Processing (ICICIP 2027).
+> T. Oladipo, A. Tankeh, F. Oladipo and A.Idoko, "M3AV: Multi-Source Evaluation of Temporal and Terminology Signals for Lecture-Caption Accessibility Triage," accepted for presentation at the IEEE 15th Int. Conf. Intelligent Control and Information Processing (ICICIP 2027).
 
 The study evaluates two caption-quality signals on 95 held-out recordings from the five source collections of the M3AV academic lecture dataset, using a frozen development-to-test protocol:
 
