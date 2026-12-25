@@ -2,7 +2,7 @@
 
 Code and evaluation data for the paper:
 
-> T. Oladipo, A. Tankeh, F. Oladipo and A.Idoko, "M3AV: Multi-Source Evaluation of Temporal and Terminology Signals for Lecture-Caption Accessibility Triage," accepted for presentation at the IEEE 15th Int. Conf. Intelligent Control and Information Processing (ICICIP 2027).
+> T. Oladipo, A. Tankeh, F. Oladipo, and A. Idoko, "M3AV: Multi-Source Evaluation of Temporal and Terminology Signals for Lecture-Caption Accessibility Triage," accepted for presentation at the 15th Int. Conf. Intelligent Control and Information Processing (ICICIP 2027).
 
 The study evaluates two caption-quality signals on 95 held-out recordings from the five source collections of the M3AV academic lecture dataset, using a frozen development-to-test protocol:
 
@@ -44,7 +44,7 @@ data/
   dev_vad_summary.csv                DEV energy-VAD and Silero means over 90 recordings
   cohort_summary.csv                 recordings and mean duration per split and source
   test_terminology_recording_groups.csv  pseudonymous recording group for each TEST case
-figures/                     Fig. 1 to Fig. 3 exactly as printed in the paper (PNG)
+figures/                     Fig. 1 to Fig. 3 exactly as printed in the paper (SVG vector, with PDF and PNG copies)
 pipeline/                    audio-to-results scripts (steps 01 to 06)
 reproduce/                   scripts that recheck every reported number
 src/m3av_signals/            frozen implementation (normalization, phonetic score, frame scoring, statistics)
@@ -56,12 +56,12 @@ third_party/metaphone/       bundled Metaphone 0.6 with its license
 - Recording and case identifiers have been removed from the released case files. Each row gives the M3AV source collection, the reference phrase, the ASR hypothesis phrase, the human category, and the binary near-miss label.
 - `test_terminology_recording_groups.csv` gives each of the 600 TEST rows a pseudonymous recording group (83 groups, coded within source) for the recording-level bootstrap. It shows which cases share a recording, not which M3AV recording that is.
 - Row order in `test_terminology_cases.csv` is the frozen order used for the stratified bootstrap; keep it unchanged to reproduce the reported intervals exactly.
-- Human categories: `terminology_nearmiss` (positive class), `ordinary_lexical_error`, `morphological_variant`, `alignment_artifact`. Labels were assigned jointly by two authors, so no inter-rater agreement is reported. Ten TEST labels carried a trailing period in the adjudication workbook; it was removed, which does not change any label.
+- Human categories: `terminology_nearmiss` (positive class), `ordinary_lexical_error`, `morphological_variant`, `alignment_artifact`. Labels were assigned jointly by two authors, so no inter-rater agreement is reported. Ten recurring word pairs (27 of the 600 TEST cases) received different near-miss labels in different cases; these frozen labels were not revised. Ten TEST labels carried a trailing period in the adjudication workbook; it was removed, which does not change any label.
 - The reference and hypothesis phrases are short excerpts derived from M3AV annotations and are shared for research reproducibility under the terms of the M3AV dataset.
 
 ## Running the full pipeline
 
-The full pipeline needs the M3AV annotation archive (`dataset_v1.0_noaudio.tar.gz`), the audio for each recording, and the list of DEV and TEST recordings as a cohort CSV with columns `recording_id, split, source`. The cohort lists are not included in this release.
+The full pipeline needs the M3AV annotation archive (`dataset_v1.0_noaudio.tar.gz`), the audio for each recording, and the list of DEV and TEST recordings as a cohort CSV with columns `recording_id, split, source`. The cohort list is not included in this repository.
 
 Audio was obtained from each recording's public video with yt-dlp (format 140) and converted to 16 kHz mono 16-bit WAV:
 
