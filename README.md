@@ -46,7 +46,7 @@ data/
   test_terminology_recording_groups.csv  pseudonymous recording group for each TEST case
 figures/                     Fig. 1 to Fig. 3 exactly as printed in the paper (SVG vector, with PDF and PNG copies)
 pipeline/                    audio-to-results scripts (steps 01 to 06)
-reproduce/                   scripts that recheck every reported number
+reproduce/                   scripts that recheck the main reported results
 src/m3av_signals/            frozen implementation (normalization, phonetic score, frame scoring, statistics)
 third_party/metaphone/       bundled Metaphone 0.6 with its license
 ```
